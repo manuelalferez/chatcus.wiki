@@ -1,1 +1,1 @@
-Welcome to the chat wiki!
+Welcome to the chatcut wiki!
