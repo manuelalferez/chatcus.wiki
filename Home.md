@@ -61,7 +61,7 @@ const io = socketio(server);
 
    When the **server** receives the handshake request, it should send back a special response that indicates that the protocol will be changing from HTTP to WebSocket. 
 
-3. We create a express app. 
+3. We create an express app. 
 
 4. With that express app, we are going to create our http server. 
 
@@ -92,7 +92,7 @@ io.on("connection", (socket) => {
 });
 ```
 
-In the client we have:
+In the client that we have:
 
 ```jsx
 // File: /client/src/Components/Chat.js
@@ -108,7 +108,7 @@ let socket = io(ENDPOINT, {
 
 1. We import Socket. 
 
-2. We define a `ENDPOINT` where occur the packets exchanged between the client and the server
+2. We define an `ENDPOINT` where occur the packets exchanged between the client and the server
 
 3. We create a new Socket instance. Why do you pass those parameters to it?
 
